@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Form</title>
+
+    <!-- Very simple styling -->
+    <style>
+        body {
+            background-color: cyan;     /* same background color */
+            font-family: Arial, sans-serif;
+        }
+        form {
+            margin: 40px;
+        }
+        table {
+            font-size: 20px;
+        }
+        td {
+            padding: 8px;
+        }
+        input[type="text"] {
+            width: 350px;
+            height: 28px;
+            font-size: 18px;
+        }
+        textarea {
+            width: 350px;
+            height: 90px;
+            font-size: 18px;
+        }
+        select {
+            width: 150px;
+            height: 30px;
+            font-size: 18px;
+        }
+        input[type="submit"],
+        input[type="reset"] {
+            font-size: 18px;
+            padding: 4px 16px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <table>
+        <!-- Name -->
+        <tr>
+            <td>Name:</td>
+            <td>
+                <input type="text" name="name" value="ABC">
+            </td>
+        </tr>
+
+        <!-- Student No. -->
+        <tr>
+            <td>Student No.:</td>
+            <td>
+                <input type="text" name="studentno" value="123456789">
+            </td>
+        </tr>
+
+        <!-- Address -->
+        <tr>
+            <td>Address:</td>
+            <td>
+                <textarea name="address">KIIT University</textarea>
+            </td>
+        </tr>
+
+        <!-- City -->
+        <tr>
+            <td>City:</td>
+            <td>
+                <select name="city">
+                    <option selected>Samridhi</option>
+                    <option>Siddharth</option>
+                    <option>Karan</option>
+                </select>
+            </td>
+        </tr>
+
+        <!-- is foreign -->
+        <tr>
+            <td>is foreign?</td>
+            <td>
+                <input type="checkbox" name="isforeign" checked>
+            </td>
+        </tr>
+
+        <!-- Gender radios -->
+        <tr>
+            <td>Male:</td>
+            <td>
+                <input type="radio" name="gender" value="male" checked>
+            </td>
+        </tr>
+        <tr>
+            <td>Female:</td>
+            <td>
+                <input type="radio" name="gender" value="female">
+            </td>
+        </tr>
+
+        <!-- Buttons -->
+        <tr>
+            <td></td>
+            <td>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>

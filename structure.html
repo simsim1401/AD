@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Structure</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f0f9fa;
+        padding: 20px;
+    }
+
+    .box {
+        border: 2px solid #c5c5c5;
+        background: #e9ecef;
+        padding: 20px;
+        margin: 15px 0;
+    }
+
+    .inner-box {
+        border: 2px solid #bbb;
+        background: #ffffff;
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    pre {
+        font-size: 16px;
+        margin: 0;
+        white-space: pre-wrap;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="box">
+<pre>&lt;html&gt;</pre>
+
+    <div class="box">
+    <pre>&lt;head&gt;</pre>
+
+        <div class="inner-box">
+        <pre>&lt;title&gt;Page title&lt;/title&gt;</pre>
+        </div>
+
+    <pre>&lt;/head&gt;</pre>
+    </div>
+
+    <div class="box">
+    <pre>&lt;body&gt;</pre>
+
+        <div class="inner-box">
+        <pre>&lt;h1&gt;This is a heading&lt;/h1&gt;</pre>
+        </div>
+
+        <div class="inner-box">
+        <pre>&lt;p&gt;This is a paragraph.&lt;/p&gt;</pre>
+        </div>
+
+        <div class="inner-box">
+        <pre>&lt;p&gt;This is another paragraph.&lt;/p&gt;</pre>
+        </div>
+
+    <pre>&lt;/body&gt;</pre>
+    </div>
+
+<pre>&lt;/html&gt;</pre>
+</div>
+
+</body>
+</html>
